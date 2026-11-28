@@ -1,0 +1,18 @@
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Chaves e variáveis de ambiente
+.env
+*.key
+
+# PDFs dos artigos (as regras do arXiv não permitem republicá-los)
+*.pdf
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
